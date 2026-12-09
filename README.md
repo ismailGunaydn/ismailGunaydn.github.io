@@ -1,6 +1,6 @@
 # ismailGunaydn.github.io
 
-**Personal hub of İsmail Günaydın** — full-stack web engineer, SEO specialist, and founder of a 24-brand digital network. This repository powers [ismailgunaydn.github.io](https://ismailgunaydn.github.io/), the central index linking every GitHub Pages site, official channel, and brand under the network.
+**Personal hub of İsmail Günaydın** — full-stack web engineer, SEO specialist, and founder of a 26-brand digital network. This repository powers [ismailgunaydn.github.io](https://ismailgunaydn.github.io/), the central index linking every GitHub Pages site, official channel, and brand under the network.
 
 [![Website](https://img.shields.io/badge/Website-ismailgunaydin.com-0a66c2?style=flat-square)](https://www.ismailgunaydin.com/)
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-2ea44f?style=flat-square)](https://ismailgunaydn.github.io/)
@@ -25,7 +25,7 @@ The deployed hub is available at **<https://ismailgunaydn.github.io/>** and acts
 
 ---
 
-## 🧩 Brand Network (24 Digital Brands)
+## 🧩 Brand Network (26 Digital Brands)
 
 ### 🛠️ Tools & Calculators
 
@@ -37,6 +37,9 @@ The deployed hub is available at **<https://ismailgunaydn.github.io/>** and acts
 | AgentSkillPacks | <https://www.agentskillpacks.com> | [Pages](https://ismailgunaydn.github.io/ToolgenX.github.io/) |
 | WheelieNames | <https://www.wheelienames.com> | [Pages](https://ismailgunaydn.github.io/WheelieNames/) · [Pages 2](https://ismailgunaydn.github.io/Wheelie_Names/) |
 | AskedTheAI | <https://www.askedtheai.com> | [Pages](https://ismailgunaydn.github.io/askedtheai-ai-shopping-guide/) |
+| How Many Moving Boxes | <https://www.howmanymovingboxes.com> | [Pages](https://ismailgunaydn.github.io/how-many-moving-boxes/) · [Google Site](https://sites.google.com/view/how-many-moving-boxes-guides) |
+| AI Skill Pack Guides | <https://modernwebseo.gumroad.com> | [Pages](https://ismailgunaydn.github.io/ai-skill-pack-guides/) |
+| Free Book Guides | <https://www.agentskillpacks.com> | [Pages](https://ismailgunaydn.github.io/free-book-guides/) |
 
 ### 🏷️ Local Services & E-commerce
 
@@ -55,6 +58,7 @@ The deployed hub is available at **<https://ismailgunaydn.github.io/>** and acts
 | Villa Işık Süsleme | <https://www.villaisiksusleme.com> | [Pages](https://ismailgunaydn.github.io/villa-isik-susleme/) |
 | LED Işıklandırma | <https://www.ledisiklandirma.com> | [Pages](https://ismailgunaydn.github.io/ledisiklandirma/) |
 | LED Süsleme | <https://www.ledsusleme.com> | [Pages](https://ismailgunaydn.github.io/ledsusleme/) |
+| Yılbaşı Işık Süsleme | <https://www.yilbasiisiksusleme.com> | [Pages](https://ismailgunaydn.github.io/Yilbasi-isikSusleme/) |
 | Yılbaşı Çam Ağacı | <https://www.yilbasicamagaci.com> | [Pages](https://ismailgunaydn.github.io/yilbasicamagaci/) |
 | Tıkla Kurye | <https://www.tiklakurye.com> | [Pages](https://ismailgunaydn.github.io/tiklakurye/) |
 | The Self Care Products | <https://www.theselfcareproducts.com> | [Pages](https://ismailgunaydn.github.io/theselfcareproducts/) |
